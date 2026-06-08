@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>After / Before Theme</title>
+    <link rel="stylesheet" href="scss/main.css">
+    <link rel="icon" href="./imgs/11681312.gif">
+</head>
+
+<body>
+    <main class="page">
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow">CSS Pseudo Theme</span>
+                <h1>Design with <span class="highlight">::before</span> and <span class="highlight">::after</span></h1>
+                <p>Creative layout accents using only CSS pseudo-elements for modern cards, buttons, and hero sections.
+                </p>
+                <a class="cta" href="#examples">See the examples</a>
+            </div>
+        </section>
+
+        <section id="examples" class="examples">
+            <div class="card copy-card">
+                <h2>Pastdan va tepadan teng chiqadigan animatsiya</h2>
+
+                <p>
+                    <code id="code" class="code-snippet">
+                        card::after { <br>
+                        content: ""; <br>
+                        position: absolute; <br>
+                        top: 0px; <br>
+                        left: 50%; <br>
+                        width: 0; <br>
+                        height: 10px; <br>
+                        background: linear-gradient(45deg, #ff6ec4, #7873f5); <br>
+                        transform: translate(-50%); <br>
+                        transition: all 0.3s ease; <br>
+                        z-index: -1;<br>
+                        }<br>
+
+                        .card:hover::after {<br>
+                            width: 100%;<br>
+                        }
+                    </code>
+                </p>
+            </div>
+            <div class="second copy-card">
+                <h2><code>Card </code> ni butunlay to'ldiruvchi</h2>
+                <p>Bu bilan sizda .Card:hover bo'lganda butunlay to'ladi </p>
+
+
+                <code id="code" class="code-second">
+                        &::after { <br>
+                        content: "";<br>
+                        position: absolute;<br>
+                        top: 0px;<br>
+                        right: 0;<br>
+                        width: 10px;<br>
+                        height: 100%;<br>
+                        background: linear-gradient(45deg, #ff6ec4, #7873f5);<br>
+                        transition: all 0.3s ease;<br>
+                        z-index: -1;<br>
+                        }<br>
+
+                        &:hover::after {<br>
+                         width: 51%;<br>
+                        }
+                    </code>
+            </div>
+            <div class="third copy-card">
+                <h2><code>Card </code> ni tepa pastdan to'ldiruvchi</h2>
+                <p>Bu bilan sizda .Card:hover bo'lganda Tepa Pastdan to'ladi </p>
+
+
+                <code id="code" class="code-third">
+                        &::after { <br>
+                        content: "";<br>
+                        position: absolute;<br>
+                        top: 0px;<br>
+                        right: 0;<br>
+                        width: 10px;<br>
+                        height: 100%;<br>
+                        background: linear-gradient(45deg, #ff6ec4, #7873f5);<br>
+                        transition: all 0.3s ease;<br>
+                        z-index: -1;<br>
+                        }<br>
+
+                        &:hover::after {<br>
+                         width: 51%;<br>
+                        }
+                    </code>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Built with CSS <strong>:before</strong> and <strong>:after</strong>.</p>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
